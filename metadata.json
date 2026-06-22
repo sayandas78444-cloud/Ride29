@@ -1,0 +1,6 @@
+{
+  "name": "Ride29",
+  "description": "Premium EV Rickshaw & Toto ride reservation platform in Asansol and Burnpur areas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
